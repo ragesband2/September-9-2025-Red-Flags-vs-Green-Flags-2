@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Red Flags vs Green Flags</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 30px;
+            font-size: 2.5em;
+        }
+
+        .summary {
+            background: #ecf0f1;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            border-left: 5px solid #3498db;
+        }
+
+        .table-container {
+            margin-bottom: 40px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        th {
+            background: linear-gradient(to right, #e74c3c, #c0392b);
+            color: white;
+            padding: 15px;
+            text-align: left;
+            font-weight: bold;
+        }
+
+        td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #ddd;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .red-flag {
+            background: #ffebee;
+            color: #c62828;
+        }
+
+        .green-flag {
+            background: #e8f5e8;
+            color: #2e7d32;
+        }
+
+        tr:hover td {
+            background-color: #f5f5f5;
+            transform: scale(1.02);
+        }
+
+        .flag-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .flag-icon {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: white;
+        }
+
+        .red-icon {
+            background: #e74c3c;
+        }
+
+        .green-icon {
+            background: #27ae60;
+        }
+
+        /* Visual Effects */
+        .glow-effect {
+            animation: glow 2s infinite alternate;
+        }
+
+        @keyframes glow {
+            from { filter: brightness(1); }
+            to { filter: brightness(1.3) drop-shadow(0 0 10px currentColor); }
+        }
+
+        .hue-shift {
+            animation: hueShift 2s infinite alternate;
+        }
+
+        @keyframes hueShift {
+            from { filter: hue-rotate(0deg); }
+            to { filter: hue-rotate(360deg); }
+        }
+
+        /* Voice Control Button */
+        .voice-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #3498db;
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 60px;
+            height: 60px;
+            font-size: 24px;
+            cursor: pointer;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            transition: all 0.3s ease;
+        }
+
+        .voice-btn:hover {
+            background: #2980b9;
+            transform: scale(1.1);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            table {
+                font-size: 14px;
+            }
+            
+            th, td {
+                padding: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Red Flags vs Green Flags</h1>
+        
+        <div class="summary">
+            <h2>Buod:</h2>
+            <p>Ang post ay nagpapakita ng matinding resentimento laban sa monogamy at bigamy dahil sa personal na trauhma (adultery, tiwala). Itinuturing ang polygamy bilang alternatibo upang maiwasan ang pagkabigo at pinsala sa kalusugan. Gayunman, ang mga ideyang ito ay kontrobersiyal at hindi tradisyonal sa mga kultural na paniniwala sa Pilipinas.</p>
+        </div>
+
+        <div class="table-container">
+            <h2>Mga Red Flags (Maling Tao)</h2>
+            <table id="redFlagsTable">
+                <thead>
+                    <tr>
+                        <th>Pamagat</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="red-flag">
+                        <td class="flag-item">
+                            <span class="flag-icon red-icon">❌</span>
+                            Pagiging bipolar
+                        </td>
+                    </tr>
+                    <tr class="red-flag">
+                        <td class="flag-item">
+                            <span class="flag-icon red-icon">❌</span>
+                            Bisexual/Lesbian/Tomboy
+                        </td>
+                    </tr>
+                    <tr class="red-flag">
+                        <td class="flag-item">
+                            <span class="flag-icon red-icon">❌</span>
+                            Hindi tanggap ng sorry
+                        </td>
+                    </tr>
+                    <tr class="red-flag">
+                        <td class="flag-item">
+                            <span class="flag-icon red-icon">❌</span>
+                            Ayaw may iba (jealous)
+                        </td>
+                    </tr>
+                    <tr class="red-flag">
+                        <td class="flag-item">
+                            <span class="flag-icon red-icon">❌</span>
+                            Walang komitment
+                        </td>
+                    </tr>
+                    <tr class="red-flag">
+                        <td class="flag-item">
+                            <span class="flag-icon red-icon">❌</span>
+                            Maaga mag-move on
+                        </td>
+                    </tr>
+                    <tr class="red-flag">
+                        <td class="flag-item">
+                            <span class="flag-icon red-icon">❌</span>
+                            May ex na nakipagbalikan
+                        </td>
+                    </tr>
+                    <tr class="red-flag">
+                        <td class="flag-item">
+                            <span class="flag-icon red-icon">❌</span>
+                            Adultery/concubinage
+                        </td>
+                    </tr>
+                    <tr class="red-flag">
+                        <td class="flag-item">
+                            <span class="flag-icon red-icon">❌</span>
+                            Hindi loyal
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="table-container">
+            <h2>Mga Green Flags (Tamang Tao)</h2>
+            <table id="greenFlagsTable">
+                <thead>
+                    <tr>
+                        <th>Pamagat</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="green-flag">
+                        <td class="flag-item">
+                            <span class="flag-icon green-icon">✅</span>
+                            Hindi bipolar
+                        </td>
+                    </tr>
+                    <tr class="green-flag">
+                        <td class="flag-item">
+                            <span class="flag-icon green-icon">✅</span>
+                            Nagpapaalam/nagliligawan
+                        </td>
+                    </tr>
+                    <tr class="green-flag">
+                        <td class="flag-item">
+                            <span class="flag-icon green-icon">✅</span>
+                            Tanggap ng sorry
+                        </td>
+                    </tr>
+                    <tr class="green-flag">
+                        <td class="flag-item">
+                            <span class="flag-icon green-icon">✅</span>
+                            Walang rebound/ex
+                        </td>
+                    </tr>
+                    <tr class="green-flag">
+                        <td class="flag-item">
+                            <span class="flag-icon green-icon">✅</span>
+                            Tinutulungan ka
+                        </td>
+                    </tr>
+                    <tr class="green-flag">
+                        <td class="flag-item">
+                            <span class="flag-icon green-icon">✅</span>
+                            Mahal ka
+                        </td>
+                    </tr>
+                    <tr class="green-flag">
+                        <td class="flag-item">
+                            <span class="flag-icon green-icon">✅</span>
+                            Commitment-focused
+                        </td>
+                    </tr>
+                    <tr class="green-flag">
+                        <td class="flag-item">
+                            <span class="flag-icon green-icon">✅</span>
+                            Hindi stick sa "1 is to 1"
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <button class="voice-btn" onclick="toggleVoice()">🎤</button>
+    </div>
+
+    <script>
+        // Initialize speech synthesis
+        const synth = window.speechSynthesis;
+        let voices = [];
+        let isSpeaking = false;
+
+        // Load available voices
+        function loadVoices() {
+            voices = synth.getVoices();
+        }
+
+        if ('speechSynthesis' in window) {
+            loadVoices();
+            if (synth.onvoiceschanged !== undefined) {
+                synth.onvoiceschanged = loadVoices;
+            }
+        }
+
+        // Text-to-speech function
+        function speak(text, callback) {
+            if (!('speechSynthesis' in window)) return;
+            
+            if (isSpeaking) {
+                synth.cancel();
+                isSpeaking = false;
+                return;
+            }
+
+            const utterance = new SpeechSynthesisUtterance(text);
+            
+            // Find Filipino voice if available
+            const filipinoVoice = voices.find(voice => 
+                voice.lang.includes('fil') || voice.name.toLowerCase().includes('filipino')
+            ) || voices[0];
+
+            utterance.voice = filipinoVoice;
+            utterance.rate = 0.9;
+            utterance.pitch = 1;
+            
+            utterance.onend = () => {
+                isSpeaking = false;
+                if (callback) callback();
+            };
+            
+            utterance.onerror = () => {
+                isSpeaking = false;
+            };
+
+            synth.speak(utterance);
+            isSpeaking = true;
+        }
+
+        // Toggle voice function
+        function toggleVoice() {
+            const container = document.querySelector('.container');
+            const textToSpeak = container.textContent.replace(/\s+/g, ' ').trim();
+            speak(textToSpeak);
+        }
+
+        // Add click events to table rows
+        document.querySelectorAll('#redFlagsTable tbody tr, #greenFlagsTable tbody tr').forEach(row => {
+            row.addEventListener('click', function(e) {
+                e.stopPropagation();
+                
+                // Apply visual effects
+                this.classList.add('glow-effect');
+                setTimeout(() => {
+                    this.classList.remove('glow-effect');
+                    this.classList.add('hue-shift');
+                    
+                    setTimeout(() => {
+                        this.classList.remove('hue-shift');
+                    }, 2000);
+                }, 500);
+
+                // Get text content and speak it
+                const text = this.textContent.trim();
+                speak(text);
+            });
+        });
+
+        // Add hover effect for better UX
+        document.querySelectorAll('td').forEach(td => {
+            td.addEventListener('mouseenter', function() {
+                this.style.transform = 'scale(1.05)';
+                this.style.boxShadow = '0 4px 8px rgba(0,0,0,0.2)';
+            });
+            
+            td.addEventListener('mouseleave', function() {
+                this.style.transform = 'scale(1)';
+                this.style.boxShadow = 'none';
+            });
+        });
+    </script>
+</body>
+</html>
